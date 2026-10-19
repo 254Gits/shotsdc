@@ -5,7 +5,7 @@ import os
 
 # --- App Configuration ---
 st.set_page_config(page_title="WEKENI ZA CABBAGE GUYS", layout="centered")
-st.title("SAFARICOM CHAPA DIMBA EASTERN REGION FINALS: Shot Map")
+st.title("SAFARICOM CHAPA DIMBA NYANZA REGION FINALS: Shot Map")
 
 # --- Goal Dimensions & Config ---
 left_post = 41.0
@@ -48,7 +48,7 @@ if "shot_df" not in st.session_state:
 # --- Sidebar Inputs ---
 st.sidebar.header("Record New Shot")
 
-team_name = st.sidebar.selectbox("Select Team", ["Aic Sultan Queen", "MCF Starlets", "The Royal Queens Academy", "Dakabaricha Sec School Football Girls", "Golden Football Academy", "SMPI Academy", "MAFA Academy", "Mbuthani Sec School"])
+team_name = st.sidebar.selectbox("Select Team", ["Plateau Queens", "Masosa Starlets", "Hedso Queens", "Otendo Comprehensive Starlets", "Awendo Football Club", "Kendu Muslim", "Obunga FC", "Indomitable Soldiers"])
 player_name = st.sidebar.text_input("Player Name", value="Player")
 player_pos = st.sidebar.text_input("Player Position", value = "Position")
 jersey_no = st.sidebar.text_input("Jersey Number", value="10")
@@ -86,7 +86,7 @@ if st.sidebar.button("Clear Data / Start Fresh"):
 
 # --- Dashboard Visualization Filter ---
 st.subheader("Filter Goal Map")
-view_option = st.radio("Display Shots For:", ["All Teams","Aic Sultan Queen", "MCF Starlets", "The Royal Queens Academy", "Dakabaricha Sec School Football Girls", "Golden Football Academy", "SMPI Academy", "MAFA Academy", "Mbuthani Sec School"], horizontal=True)
+view_option = st.radio("Display Shots For:", ["All Teams","Plateau Queens", "Masosa Starlets", "Hedso Queens", "Otendo Comprehensive Starlets", "Awendo Football Club", "Kendu Muslim", "Obunga FC", "Indomitable Soldiers"], horizontal=True)
 
 # Filter Data based on selection
 if view_option == "All Teams":
