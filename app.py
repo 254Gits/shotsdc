@@ -4,8 +4,8 @@ import pandas as pd
 import os
 
 # --- App Configuration ---
-st.set_page_config(page_title="WEKENI ZA CABBAGE GUYS", layout="centered")
-st.title("SAFARICOM CHAPA DIMBA NYANZA REGION FINALS: Shot Map")
+st.set_page_config(page_title="SDC SHOT MAPS", layout="centered")
+st.title("SAFARICOM CHAPA DIMBA NAIROBI REGION FINALS: Shot Map")
 
 # --- Goal Dimensions & Config ---
 left_post = 41.0
@@ -48,7 +48,7 @@ if "shot_df" not in st.session_state:
 # --- Sidebar Inputs ---
 st.sidebar.header("Record New Shot")
 
-team_name = st.sidebar.selectbox("Select Team", ["Plateau Queens", "Masosa Starlets", "Hedso Queens", "Otendo Comprehensive Starlets", "Awendo Football Club", "Kendu Muslim", "Obunga FC", "Indomitable Soldiers"])
+team_name = st.sidebar.selectbox("Select Team", ["Beijing Raiders", "Misericordiae Queens", "Gudush Soccer Academy", "Macmillan Queens", "Green Kenya Football", "Academy Mwiki All Stars", "Young Rovers Soccer Club", "Wamy High"])
 player_name = st.sidebar.text_input("Player Name", value="Player")
 player_pos = st.sidebar.text_input("Player Position", value = "Position")
 jersey_no = st.sidebar.text_input("Jersey Number", value="10")
@@ -86,7 +86,7 @@ if st.sidebar.button("Clear Data / Start Fresh"):
 
 # --- Dashboard Visualization Filter ---
 st.subheader("Filter Goal Map")
-view_option = st.radio("Display Shots For:", ["All Teams","Plateau Queens", "Masosa Starlets", "Hedso Queens", "Otendo Comprehensive Starlets", "Awendo Football Club", "Kendu Muslim", "Obunga FC", "Indomitable Soldiers"], horizontal=True)
+view_option = st.radio("Display Shots For:", ["All Teams","Beijing Raiders", "Misericordiae Queens", "Gudush Soccer Academy", "Macmillan Queens", "Green Kenya Football", "Academy Mwiki All Stars", "Young Rovers Soccer Club", "Wamy High"], horizontal=True)
 
 # Filter Data based on selection
 if view_option == "All Teams":
