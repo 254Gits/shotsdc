@@ -1,6 +1,6 @@
 # Shot Tracker
 
-A simple web app built with *Python** and *Streamlit* to track match shots, visualize goal placements live, and export CSV logs for the Safaricom Chapa Dimba tournament.
+A simple web app built with *Python* and *Streamlit* to track match shots, visualize goal placements live, and export CSV logs for the Safaricom Chapa Dimba tournament.
 
 # Features
 * *Two-Team Tracking:* Log shots for both *Own Team* and *Opponent* in the same match.
