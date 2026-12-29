@@ -1,4 +1,4 @@
-#Shot Tracker
+# Shot Tracker
 
 A simple web app built with *Python** and *Streamlit* to track match shots, visualize goal placements live, and export CSV logs for the Safaricom Chapa Dimba tournament.
 
